@@ -90,7 +90,7 @@ window.DADOS = [
         "tipo": "texto",
         "titulo": "A porta",
         "paragrafos": [
-          "A formação foi gratuita do começo ao fim. Parece pouco, mas essa escolha mudou tudo: estudar sem calcular o custo de cada mês, sem escolher entre o curso e a casa. Ocupar uma sala de Python, web, IA e arquitetura sabendo que o lugar era nosso.",
+          "A formação foi gratuita do começo ao fim. Parece pouco, mas essa escolha mudou tudo: estudar sem calcular o custo de cada mês, sem escolher entre o curso e a casa.",
           "Sem a gratuidade, nada disso teria acontecido. A autonomia começou no direito de aprender sem pedir licença."
         ]
       },
@@ -98,8 +98,7 @@ window.DADOS = [
         "tipo": "texto",
         "titulo": "O que se multiplica",
         "paragrafos": [
-          "Levamos a excelência técnica que a formação exigiu e a convicção de que ela não para em nós. Quando alguém de casa vê o primeiro projeto rodando, o primeiro emprego chegando, a primeira renda ajudando no fim do mês, a vida muda para a família inteira — não só para quem recebe o diploma.",
-          "Ficou também o hábito de perguntar, testar e refazer. É discreto, mas é o que sustenta uma carreira."
+          "Levamos a excelência técnica que a formação exigiu e a convicção de que ela não para em nós. Quando alguém de casa vê o primeiro projeto rodando, o primeiro emprego chegando, a primeira renda ajudando no fim do mês, a vida muda para a família inteira — não só para quem recebe o diploma."
         ]
       },
       {
