@@ -197,7 +197,7 @@ palco 1160 × 820
 
 - `assets/img/homenageados/<slug>/foto-01.webp`, `foto-02.webp`.
 - `assets/img/marca/selo-cera.webp` e `selo-cera.png`: o lacre de cera recortado, otimizado e com fallback PNG. O original `carimbo.png` é fonte local, não vai para o site.
-- Placeholders atuais: SVGs abstratos, sem fotos falsas da internet.
+- As fotos das cartas são reais, cedidas pela turma e pelo projeto Stitch; o alt descreve a cena.
 - Imagem OG 1200 × 630, gerada a partir de HTML com as fontes do próprio projeto; traz o símbolo da Turma Ginga em verde.
 - Favicon SVG com o selo CG.
 - `loading="lazy"` e `decoding="async"` nas imagens de conteúdo; o lacre com `loading="eager"` e fallback.

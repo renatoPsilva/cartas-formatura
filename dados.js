@@ -15,28 +15,28 @@ window.DADOS = [
         "tipo": "texto",
         "titulo": "Querida Nuricel",
         "paragrafos": [
-          "Quando o Instituto Alpha Lumen e a Alpha EdTech ainda eram um sonho, você já enxergava o que ninguém tinha visto: jovens de escolas públicas capazes de construir tecnologia de verdade, desde que alguém abrisse a porta. Esta carta nasce desse gesto. Somos a turma de 2026, e a nossa formatura é, antes de tudo, a prova de que a sua coragem de acreditar chegou no tempo certo."
+          "Quando o Instituto Alpha Lumen e a Alpha EdTech ainda eram uma ideia, você já via o que quase ninguém via: jovens de escolas públicas capazes de construir tecnologia de verdade, desde que alguém abrisse a porta. A nossa formatura é a prova de que essa aposta chegou na hora certa."
         ]
       },
       {
         "tipo": "texto",
         "titulo": "O sonho",
         "paragrafos": [
-          "Um sonho sozinho não sustenta uma escola. O seu virou método: formação acelerada, gratuita, com rigor técnico e impacto social genuíno. A Alpha EdTech nasceu sem fins lucrativos, apostando que talento existe em todos os lugares e que a oportunidade precisa ser construída. Você a construiu com amor, rigor e generosidade. Cada linha de código que aprendemos carrega um pouco dessa escolha."
+          "Um sonho sozinho não sustenta uma escola. O seu virou método: formação acelerada, gratuita, com rigor técnico e impacto social de verdade. A Alpha EdTech nasceu sem fins lucrativos, apostando que talento existe em todos os lugares e que a oportunidade precisa ser construída. Você a construiu com amor, rigor e generosidade. Cada linha de código que aprendemos carrega um pouco dessa escolha."
         ]
       },
       {
         "tipo": "texto",
         "titulo": "O Instituto",
         "paragrafos": [
-          "O Instituto Alpha Lumen, que você preside desde 2013, nasceu para reconhecer potencial em estudantes de escolas públicas. Foi essa cultura de colaboração e autonomia que chegou até a Alpha EdTech e fez a turma acreditar que o lugar era nosso. Em 2026, mais de quarenta profissionais de software saem daqui — sabendo programar e entendendo que o conhecimento serve para transformar o ecossistema ao redor."
+          "O Instituto Alpha Lumen, que você preside desde 2013, nasceu para reconhecer potencial em estudantes de escolas públicas. Essa cultura de colaboração e autonomia chegou à Alpha EdTech e fez a turma acreditar que o lugar era nosso. Em 2026, mais de quarenta profissionais de software saem daqui sabendo programar — e entendendo que o conhecimento transforma o que está ao redor."
         ]
       },
       {
         "tipo": "texto",
         "titulo": "O compromisso",
         "paragrafos": [
-          "Saímos com uma responsabilidade que não cabe em um diploma: a de retribuir. “Uma vez Alpha, sempre Alpha” deixa de ser lema e vira compromisso — abrir portas para quem vem depois, como você abriu para nós. Obrigado, Dona Nuricel, por sonhar antes, por sustentar o sonho quando ele ainda era frágil e por nos dar ferramentas para transformar não só nossas vidas, mas tudo ao redor."
+          "Saímos com uma responsabilidade que não cabe em um diploma: a de retribuir. “Uma vez Alpha, sempre Alpha” deixa de ser lema e vira compromisso. Abrir portas para quem vem depois, como você abriu para nós. Obrigado, Dona Nuricel, por sonhar antes, por sustentar o sonho quando ele ainda era frágil e por nos dar ferramentas para transformar nossas vidas e o que está ao redor."
         ]
       },
       {
@@ -45,24 +45,24 @@ window.DADOS = [
         "fotos": [
           {
             "src": "assets/img/homenageados/nuricel/foto-02.webp",
-            "alt": "Imagem ilustrativa gerada por IA: Nuricel com formandos e time segurando a bandeira da Alpha EdTech em frente ao Instituto Alpha Lumen.",
-            "legenda": "Com os formandos, em frente ao Instituto."
+            "alt": "Foto: Nuricel e formandos da Alpha EdTech em frente ao Instituto Alpha Lumen, com a bandeira da escola.",
+            "legenda": "Com os formandos, em frente ao Instituto: acreditar abre caminhos."
           },
           {
             "src": "assets/img/homenageados/nuricel/foto-01.webp",
-            "alt": "Imagem ilustrativa gerada por IA: Nuricel com o time no balcão da Alpha EdTech.",
-            "legenda": "No balcão da Alpha EdTech."
+            "alt": "Foto: Nuricel e a equipe da Alpha EdTech atrás do balcão do estande, com a marca da escola ao fundo.",
+            "legenda": "No balcão da Alpha EdTech, cada conversa virava acolhimento."
           },
           {
             "src": "assets/img/homenageados/nuricel/foto-03.webp",
-            "alt": "Imagem ilustrativa gerada por IA: Nuricel com um grupo grande no Science Days, sob a bandeira da Alpha EdTech.",
-            "legenda": "Science Days."
+            "alt": "Foto: Nuricel e um grupo grande de estudantes e equipe no Science Days, com a bandeira da Alpha EdTech.",
+            "legenda": "No Science Days: de perto, o futuro que ela ajudou a construir."
           }
         ]
       },
       {
         "tipo": "citacao",
-        "texto": "O verdadeiro impacto da tecnologia só existe quando ela é colocada a serviço da transformação social e do potencial humano.",
+        "texto": "A tecnologia só encontra sentido quando serve às pessoas e ao potencial de quem está começando.",
         "autor": "Síntese da presença de Nuricel na Alpha EdTech"
       },
       {
@@ -83,15 +83,15 @@ window.DADOS = [
         "titulo": "Para a Cummins",
         "paragrafos": [
           "Muitos de nós chegamos à Alpha EdTech com vontade de aprender e com o peso de uma distância que parecia grande demais. O mercado de tecnologia era uma cidade iluminada do outro lado do rio: dava para ver, mas não parecia haver caminho até lá.",
-          "Sua parceria construiu esse caminho, sem pedir que fôssemos outros. Obrigado por acreditar em nós antes mesmo de nos conhecer."
+          "A sua parceria construiu esse caminho, sem pedir que fôssemos outros. Obrigado por acreditar em nós antes mesmo de nos conhecer."
         ]
       },
       {
         "tipo": "texto",
         "titulo": "A porta",
         "paragrafos": [
-          "A formação foi gratuita do começo ao fim. Dito assim, parece pouco, mas essa escolha mudou tudo: significou estudar sem calcular o custo de cada mês, sem escolher entre o curso e a casa. Significou ocupar uma sala de Python, web, IA e arquitetura sabendo que o lugar era nosso.",
-          "A gratuidade não era um detalhe: era a condição para estarmos ali. A autonomia começou ali, no direito de aprender sem pedir licença."
+          "A formação foi gratuita do começo ao fim. Parece pouco, mas essa escolha mudou tudo: estudar sem calcular o custo de cada mês, sem escolher entre o curso e a casa. Ocupar uma sala de Python, web, IA e arquitetura sabendo que o lugar era nosso.",
+          "Sem a gratuidade, nada disso teria acontecido. A autonomia começou no direito de aprender sem pedir licença."
         ]
       },
       {
@@ -106,7 +106,7 @@ window.DADOS = [
         "tipo": "texto",
         "titulo": "O que desejamos",
         "paragrafos": [
-          "Desejamos que essa parceria continue encontrando quem ainda está do outro lado do rio, gente com talento e poucas chances de mostrar o que sabe. Que as próximas turmas entrem na mesma sala, com a mesma gratuidade, e que a porta siga aberta para outras, tão possível quanto foi para nós."
+          "Desejamos que essa parceria continue encontrando quem ainda está do outro lado do rio: gente com talento e poucas chances de mostrar o que sabe. Que as próximas turmas entrem na mesma sala, com a mesma gratuidade, e que a porta continue aberta como foi para nós."
         ]
       },
       {
@@ -115,14 +115,14 @@ window.DADOS = [
         "fotos": [
           {
             "src": "assets/img/homenageados/cummins/foto-01.webp",
-            "alt": "Imagem ilustrativa gerada por IA: equipe e formandos da Alpha EdTech reunidos com a bandeira da escola e troféus sobre a mesa.",
-            "legenda": "A turma com a bandeira e os troféus."
+            "alt": "Foto: equipe e formandos da Alpha EdTech reunidos com a bandeira da escola e troféus sobre a mesa.",
+            "legenda": "A turma com a bandeira e os troféus: o que a sua confiança construiu."
           }
         ]
       },
       {
         "tipo": "citacao",
-        "texto": "Um motor potente move máquinas. Uma empresa consciente move destinos.",
+        "texto": "Um motor potente move máquinas. Uma empresa que acredita em pessoas move destinos.",
         "autor": "Síntese da Turma Ginga"
       },
       {
@@ -142,28 +142,28 @@ window.DADOS = [
         "tipo": "texto",
         "titulo": "Querido Samir",
         "paragrafos": [
-          "Durante os meses desta formação na Alpha EdTech, aprendemos a reconhecer o trabalho que faz o projeto acontecer. Enquanto os professores compartilhavam código, lógica e arquitetura, você sustentava o chão sob nossos pés. Você estava nas conversas de corredor, nas telas e nos bastidores que ninguém vê, garantindo que cada detalhe chegasse ao lugar certo."
+          "Durante os meses desta formação, aprendemos a reconhecer o trabalho que faz o projeto acontecer. Enquanto os professores compartilhavam código, lógica e arquitetura, você sustentava o chão sob nossos pés. Estava nas conversas de corredor, nas telas e nos bastidores que ninguém vê, garantindo que cada detalhe chegasse ao lugar certo."
         ]
       },
       {
         "tipo": "texto",
         "titulo": "A ponte",
         "paragrafos": [
-          "Liderar operações em um ambiente de formação intenso é difícil; fazer isso com escuta, humor e cuidado é raro. Você nunca foi apenas um gestor de processos: foi a ponte entre alunos, professores e empresas, garantindo que nossas dúvidas fossem acolhidas e que nossos talentos fossem vistos como pessoas, não números."
+          "Liderar operações em um ambiente de formação intenso é difícil; fazer isso com escuta, humor e cuidado é raro. Você não ficou só nos processos. Foi a ponte entre alunos, professores e empresas, fez nossas dúvidas caberem e nossos talentos serem vistos como pessoas, não números."
         ]
       },
       {
         "tipo": "texto",
         "titulo": "O que fica",
         "paragrafos": [
-          "Obrigado pelas palavras nos corredores e nas telas, pelas noites de organização para que avaliações, mentorias e eventos acontecessem, e pela serenidade que nos lembrava de que todo obstáculo tinha solução. Obrigado por ouvir o que a turma trazia, mesmo quando o assunto não era operacional."
+          "Obrigado pelas palavras nos corredores e nas telas, pelas noites de organização para que avaliações, mentorias e eventos acontecessem, e pela serenidade que nos lembrava de que todo obstáculo tinha solução. E por ouvir o que a turma trazia, mesmo quando o assunto não era operacional."
         ]
       },
       {
         "tipo": "texto",
         "titulo": "O que levamos",
         "paragrafos": [
-          "Levamos daqui um modelo de gestão humanizada e a certeza de que cuidar também é fazer acontecer. Você nos mostrou que liderar é abrir espaço para que os outros cresçam. Aonde quer que a nossa carreira nos leve, haverá para sempre um traço do seu cuidado viabilizando nossos sonhos. Obrigado por acreditar que nenhuma trajetória fica para trás."
+          "Levamos daqui um modelo de gestão humanizada e a certeza de que cuidar também é fazer acontecer. Você nos mostrou que liderar é abrir espaço para que os outros cresçam. Aonde quer que a nossa carreira nos leve, vai haver um traço do seu cuidado abrindo caminho. Obrigado por acreditar que nenhuma trajetória fica para trás."
         ]
       },
       {
@@ -172,24 +172,24 @@ window.DADOS = [
         "fotos": [
           {
             "src": "assets/img/homenageados/samir/foto-01.webp",
-            "alt": "Imagem ilustrativa gerada por IA: Samir segurando um troféu em celebração da Alpha EdTech.",
-            "legenda": "Samir celebra com o troféu da Alpha EdTech."
+            "alt": "Foto: Samir segurando um troféu em um evento da Alpha EdTech.",
+            "legenda": "Samir e o troféu: liderança que abre espaço para os outros."
           },
           {
             "src": "assets/img/homenageados/samir/foto-02.webp",
-            "alt": "Imagem ilustrativa gerada por IA: Samir e a turma reunida no terraço, com bandeiras da Alpha EdTech.",
-            "legenda": "A turma reunida no terraço, com as bandeiras da Alpha EdTech."
+            "alt": "Foto: Samir e a turma reunida no terraço, com bandeiras da Alpha EdTech.",
+            "legenda": "A turma no terraço: o time que ele ajudou a manter unido."
           },
           {
             "src": "assets/img/homenageados/samir/foto-03.webp",
-            "alt": "Imagem ilustrativa gerada por IA: Samir com a equipe e parceiros no Espaço Avibras Inovação.",
-            "legenda": "Samir com a equipe e os parceiros no Espaço Avibras Inovação."
+            "alt": "Foto: Samir com a equipe e parceiros no Espaço Avibras Inovação.",
+            "legenda": "Samir com a equipe e os parceiros: quem conecta constrói."
           }
         ]
       },
       {
         "tipo": "citacao",
-        "texto": "Liderança não é sobre estar no comando; é sobre cuidar daqueles que estão sob seus cuidados e abrir caminhos onde antes só havia barreiras.",
+        "texto": "Liderar é cuidar de quem está por perto e abrir caminhos onde antes só havia barreiras.",
         "autor": "Síntese da presença de Samir na Alpha EdTech"
       },
       {
@@ -209,14 +209,14 @@ window.DADOS = [
         "tipo": "texto",
         "titulo": "Querido Rogério",
         "paragrafos": [
-          "Quando alguma coisa trava no meio da aula, o primeiro nome que a turma procura é o seu. Não porque você esteja no palco, mas porque você está por perto — nos bastidores de cada aula, no ambiente que insiste em não abrir. Foi assim em muitos dias: um código que não rodava, um ambiente que falhava, uma aula que precisava acontecer sem atrito. Você aparecia, ouvia e resolvia. E a aula seguia."
+          "Quando alguma coisa trava no meio da aula, o primeiro nome que a turma procura é o seu. Você não está no palco, mas está por perto: nos bastidores de cada aula, no ambiente que insiste em não abrir. Foram muitos dias assim — um código que não rodava, uma aula que precisava acontecer sem atrito. Você aparecia, ouvia e resolvia. E a aula seguia."
         ]
       },
       {
         "tipo": "texto",
         "titulo": "Os gargalos que somem",
         "paragrafos": [
-          "Seu trabalho é feito de gargalos que somem. Um acesso liberado, um ambiente ajustado, uma dúvida que já não é urgente. Quase não se nota, mas é o que permite a aula acontecer sem tropeço.",
+          "Seu trabalho é feito de gargalos que somem. Um acesso liberado, um ambiente ajustado, uma dúvida que já não é urgente. Quase ninguém vê, mas é o que permite a aula acontecer sem tropeço.",
           "Você descomplica o que parece difícil e não trata problema técnico como incômodo. Trata como parte do caminho de quem aprende, com paciência para explicar de novo."
         ]
       },
@@ -224,7 +224,7 @@ window.DADOS = [
         "tipo": "texto",
         "titulo": "De onde vem a calma",
         "paragrafos": [
-          "De Campinas, formado pela Unicamp e com anos de estrada na tecnologia, você chegou à Alpha Digital como desenvolvedor full stack. Mas o que a turma conheceu foi outra face desse caminho: a de quem já viu sistemas falharem e aprendeu a manter a calma.",
+          "De Campinas, formado pela Unicamp, você já tinha anos de estrada na tecnologia quando chegou à Alpha Digital como desenvolvedor full stack. A turma conheceu outra face desse caminho: a de quem viu sistemas falharem e aprendeu a manter a calma.",
           "Talvez venha daí a paciência. Anos de TI ensinam que nem tudo se resolve na primeira tentativa e que explicar de novo, com cuidado, também é trabalho."
         ]
       },
@@ -232,13 +232,34 @@ window.DADOS = [
         "tipo": "texto",
         "titulo": "O que sustenta",
         "paragrafos": [
-          "Levamos daqui a certeza de que tecnologia se faz com presença, apoio e colaboração. Não é só o código que roda: é alguém do outro lado, garantindo que ninguém fique parado por causa de um obstáculo.",
+          "Tecnologia se faz com presença, apoio e colaboração. O código roda, mas alguém precisa estar do outro lado para que ninguém fique parado por causa de um obstáculo.",
           "Obrigado por cuidar dos bastidores e por acreditar no nosso potencial mesmo quando tudo parecia travar. O que você sustenta não aparece no palco, mas acontece em cada aula."
         ]
       },
       {
+        "tipo": "foto",
+        "titulo": "Registros",
+        "fotos": [
+          {
+            "src": "assets/img/homenageados/rogerio/foto-01.webp",
+            "alt": "Foto: Rogério e uma mulher em uma selfie na praia, com o mar e um poste de madeira ao fundo.",
+            "legenda": "Vida e leveza: o sorriso que ele leva para além dos bastidores."
+          },
+          {
+            "src": "assets/img/homenageados/rogerio/foto-02.webp",
+            "alt": "Foto: Rogério e a equipe da Alpha EdTech atrás do estande com a toalha da escola, em um evento com crachás do Science Days.",
+            "legenda": "No Science Days: a energia que contagia a equipe e os estudantes."
+          },
+          {
+            "src": "assets/img/homenageados/rogerio/foto-03.webp",
+            "alt": "Foto: Rogério e um grupo grande de pessoas da Alpha EdTech reunidos em um auditório, com a bandeira da escola à frente.",
+            "legenda": "No encontro geral: o suporte que une toda a rede de educadores."
+          }
+        ]
+      },
+      {
         "tipo": "citacao",
-        "texto": "A maior tecnologia é aquela que permite que cada aluno e professor alcance seu máximo sem nenhum obstáculo no caminho.",
+        "texto": "A melhor tecnologia é a que some no caminho e deixa cada aluno e professor chegar mais longe.",
         "autor": "Síntese da presença de Rogério na Alpha EdTech"
       },
       {
@@ -258,7 +279,7 @@ window.DADOS = [
         "tipo": "texto",
         "titulo": "Querido Kenji",
         "paragrafos": [
-          "Ensinar a escrever código é uma coisa; ensinar a pensar antes dele é outra. Você fez as duas. Na coordenação de hard skills, a régua alta nunca foi vaidade: era o jeito de dizer que a profissão que escolhemos exige preparo. Aprender com você foi descobrir que exigência e cuidado cabem na mesma frase, e que ser referência começa por não aceitar respostas pela metade."
+          "Ensinar a escrever código é uma coisa; ensinar a pensar antes dele é outra. Você fez as duas. Na coordenação de hard skills, a régua alta nunca foi vaidade: era o jeito de dizer que a profissão que escolhemos exige preparo. Aprender com você foi descobrir que exigência e cuidado cabem na mesma frase — e que ser referência começa por não aceitar respostas pela metade."
         ]
       },
       {
@@ -272,14 +293,14 @@ window.DADOS = [
         "tipo": "texto",
         "titulo": "O cafezinho",
         "paragrafos": [
-          "Em algum intervalo entre códigos e refatorações, a tela se fechava e a conversa abria. O cafezinho com o Kenji era o lugar onde assuntos plurais entravam na aula: o país, o trabalho, o que faríamos com a oportunidade que recebemos. Você nos lembrava de que aprender na Alpha EdTech só faz sentido se virar impacto para alguém. Saíamos mais atentos ao mundo — e com a sensação de ter sido ouvidos."
+          "Em algum intervalo entre códigos e refatorações, a tela se fechava e a conversa abria. O cafezinho com você era o lugar onde o mundo entrava na aula: o país, o trabalho, o que faríamos com a oportunidade que recebemos. Você nos lembrava de que aprender na Alpha EdTech só faz sentido se virar impacto para alguém. Saíamos mais atentos ao mundo — e com a sensação de ter sido ouvidos."
         ]
       },
       {
         "tipo": "texto",
         "titulo": "A régua",
         "paragrafos": [
-          "Fica a ética antes do atalho, o método antes da pressa e a coragem de perguntar até entender. Fica a sua régua: a de quem forma arquitetos, não apenas programadores. Vamos levar o hábito de buscar o fundamento e de tratar as pessoas com o mesmo cuidado que dedicamos ao código. Obrigado por não nos deixar acomodar. A exigência que hoje reconhecemos como cuidado seguirá conosco."
+          "Fica a ética antes do atalho, o método antes da pressa, a coragem de perguntar até entender. Fica a sua régua: a de quem forma arquitetos, não só gente que sabe programar. Vamos levar o hábito de buscar o fundamento e de tratar as pessoas com o mesmo cuidado que dedicamos ao código. Obrigado por não nos deixar acomodar. A exigência que hoje reconhecemos como cuidado seguirá conosco."
         ]
       },
       {
@@ -288,24 +309,24 @@ window.DADOS = [
         "fotos": [
           {
             "src": "assets/img/homenageados/kenji/foto-01.webp",
-            "alt": "Imagem ilustrativa gerada por IA: Kenji em frente ao painel de boas-vindas do Clube dos Sonhos, do Instituto Alpha Lumen.",
-            "legenda": "No Clube dos Sonhos, do Instituto Alpha Lumen."
+            "alt": "Foto: Kenji em frente ao painel de boas-vindas do Clube dos Sonhos, do Instituto Alpha Lumen.",
+            "legenda": "No Clube dos Sonhos: o professor que ensina a sonhar com método."
           },
           {
             "src": "assets/img/homenageados/kenji/foto-02.webp",
-            "alt": "Imagem ilustrativa gerada por IA: a comunidade da Alpha EdTech reunida com a bandeira oficial.",
-            "legenda": "A comunidade da Alpha EdTech."
+            "alt": "Foto: a comunidade da Alpha EdTech reunida com a bandeira oficial.",
+            "legenda": "A comunidade da Alpha EdTech: o coletivo que ele ajudou a elevar."
           },
           {
             "src": "assets/img/homenageados/kenji/foto-03.webp",
-            "alt": "Imagem ilustrativa gerada por IA: equipe e alunos na fachada do Instituto Alpha Lumen.",
-            "legenda": "Na fachada do Instituto Alpha Lumen."
+            "alt": "Foto: equipe e alunos na fachada do Instituto Alpha Lumen.",
+            "legenda": "Na fachada do Instituto: a referência que segue abrindo caminhos."
           }
         ]
       },
       {
         "tipo": "citacao",
-        "texto": "Ser professor dessa nova geração significa ser referência. Referência de valores, dos valores éticos e morais para o futuro.",
+        "texto": "Ser professor desta geração é ser referência. De valores, de ética e do que queremos para o futuro.",
         "autor": "Síntese da presença de Kenji na Alpha EdTech"
       },
       {
@@ -355,24 +376,24 @@ window.DADOS = [
         "fotos": [
           {
             "src": "assets/img/homenageados/flavia/foto-01.webp",
-            "alt": "Imagem ilustrativa gerada por IA: Flávia em pé diante de um mural com a linha do tempo “Nossa jornada de crescimento”.",
-            "legenda": "Diante do mural da nossa jornada."
+            "alt": "Foto: Flávia em pé diante de um mural com a linha do tempo “Nossa jornada de crescimento”.",
+            "legenda": "Diante do mural da jornada: a escuta que fez cada etapa valer."
           },
           {
             "src": "assets/img/homenageados/flavia/foto-02.webp",
-            "alt": "Imagem ilustrativa gerada por IA: Flávia em um mirante de pedra diante de uma lagoa em cratera, sob céu nublado.",
-            "legenda": "Do lado de fora da sala."
+            "alt": "Foto: Flávia em um mirante de pedra diante de uma lagoa em cratera, sob céu nublado.",
+            "legenda": "Do lado de fora da sala: a curiosidade que ela leva para a aula."
           },
           {
             "src": "assets/img/homenageados/flavia/foto-03.webp",
-            "alt": "Imagem ilustrativa gerada por IA: Flávia caminhando em uma rua colonial de casarões coloridos, com uma igreja de cúpula amarela ao fundo.",
-            "legenda": "Cores e caminhos."
+            "alt": "Foto: Flávia caminhando em uma rua colonial de casarões coloridos, com uma igreja de cúpula amarela ao fundo.",
+            "legenda": "Cores e caminhos: o olhar dela para o mundo também vira aula."
           }
         ]
       },
       {
         "tipo": "citacao",
-        "texto": "Obrigada por nos lembrar que o código mais complexo e mais valioso a ser cultivado é o coração humano.",
+        "texto": "Obrigado por nos lembrar que o código mais complexo e mais valioso a ser cultivado é o coração humano.",
         "autor": "Homenagem da Turma Ginga"
       },
       {
@@ -393,7 +414,7 @@ window.DADOS = [
         "titulo": "Querido Luis",
         "paragrafos": [
           "Há professores que explicam e professores que sentam junto. Você escolheu o segundo. Quando o terminal parecia um labirinto sem saída, você puxou uma cadeira, leu o erro com calma e nos deixou chegar à resposta.",
-          "Não era só sobre código: era sobre não desistir de ninguém. Nenhuma pergunta era boba. Foi assim que aprendemos a confiar no processo — e em você."
+          "Não era só código. Era não desistir de ninguém. Nenhuma pergunta era boba. Foi assim que aprendemos a confiar no processo — e em você."
         ]
       },
       {
@@ -415,7 +436,7 @@ window.DADOS = [
         "titulo": "O caminho de volta",
         "paragrafos": [
           "Poucos professores podem dizer que já estiveram nesta cadeira. Você pode. Foi aspirante na Alpha EdTech e sentiu as mesmas incertezas e o peso do recomeço. Ver você hoje como professor e arquiteto de software prova que o caminho é real e possível.",
-          "É isso que fica: a prova de que dá para chegar lá. Obrigado por voltar e segurar a mão de quem vem depois."
+          "Fica a prova de que dá para chegar lá. Obrigado por voltar e segurar a mão de quem vem depois."
         ]
       },
       {
@@ -424,8 +445,8 @@ window.DADOS = [
         "fotos": [
           {
             "src": "assets/img/homenageados/luis/foto-01.webp",
-            "alt": "Imagem ilustrativa gerada por IA: Luis, a esposa e as duas filhas posam juntos atrás de um globo terrestre e livros.",
-            "legenda": "Luis e a família."
+            "alt": "Foto: Luis, a esposa e as duas filhas posam juntos atrás de um globo terrestre e livros.",
+            "legenda": "Luis e a família: o cuidado que ele ensina antes de qualquer código."
           }
         ]
       },
@@ -467,7 +488,7 @@ window.DADOS = [
         "tipo": "texto",
         "titulo": "A casa",
         "paragrafos": [
-          "Você nasceu em São Bernardo do Campo e hoje vive em Juazeiro do Norte. O melhor do tempo livre tem nome: a esposa, os filhos, um anime, uma música d'O Grilo. Você fala disso sem pressa, com o mesmo carinho com que explica uma função.",
+          "O melhor do seu tempo livre tem nome: a esposa, os filhos, um anime, uma música d'O Grilo. Você fala disso sem pressa, com o mesmo carinho com que explica uma função.",
           "São detalhes que não entram no código, mas dizem muito sobre você. É bom saber que a calma que você ensina mora também em casa."
         ]
       },
@@ -485,13 +506,13 @@ window.DADOS = [
         "fotos": [
           {
             "src": "assets/img/homenageados/mori/foto-01.webp",
-            "alt": "Imagem ilustrativa gerada por IA: Mori sentado com a esposa e os dois filhos, em uma sala com decoração de Natal.",
-            "legenda": "Mori e a família."
+            "alt": "Foto: Mori sentado com a esposa e os dois filhos, em uma sala com decoração de Natal.",
+            "legenda": "Mori e a família: a calma que ele ensina também mora em casa."
           },
           {
             "src": "assets/img/homenageados/mori/foto-02.webp",
-            "alt": "Imagem ilustrativa gerada por IA: Mori sentado com o filho ao lado e a filha no colo, em um retrato em preto e branco.",
-            "legenda": "Com os filhos."
+            "alt": "Foto: Mori sentado com o filho ao lado e a filha no colo, em um retrato em preto e branco.",
+            "legenda": "Com os filhos: o cuidado que ele leva para a sala começa em casa."
           }
         ]
       },
@@ -551,8 +572,8 @@ window.DADOS = [
         "fotos": [
           {
             "src": "assets/img/homenageados/marcotti/foto-01.webp",
-            "alt": "Imagem ilustrativa gerada por IA: Marcotti e a família reunidos em frente à estátua do Pequeno Príncipe, em um museu.",
-            "legenda": "Com a família, no museu."
+            "alt": "Foto: Marcotti e a família reunidos em frente à estátua do Pequeno Príncipe, em um museu.",
+            "legenda": "Com a família, no museu: a curiosidade que ele leva para a aula."
           }
         ]
       },
@@ -578,15 +599,15 @@ window.DADOS = [
         "tipo": "texto",
         "titulo": "Querido Zanetti",
         "paragrafos": [
-          "Você voltou à Alpha como mestre de IA, mas trouxe junto a história de quem já foi aspirante Dev da casa. Ver essa trajetória de perto mudou o nosso jeito de olhar o futuro: ele deixou de ser distante e passou a ter o seu rosto.",
-          "Com a sua mente rápida e o humor de quem já colocou vários agentes para rodar e saiu com a roupa do avesso, você transformou conceitos densos em algo fascinante e acessível."
+          "Você voltou à Alpha como mestre de IA, mas trouxe a história de quem já foi aspirante Dev da casa. Ver essa trajetória de perto mudou nosso olhar sobre o futuro: ele deixou de ser distante e passou a ter o seu rosto.",
+          "Com a mente rápida e o humor de quem já colocou agentes para rodar e saiu com a roupa do avesso, você tornou conceitos densos fascinantes e acessíveis."
         ]
       },
       {
         "tipo": "texto",
         "titulo": "Código vivo",
         "paragrafos": [
-          "Você nos ensinou que programar não é empilhar comandos, mas cuidar de organismos que precisam resolver problemas reais. Entre arquiteturas agênticas e experimentos que nem sempre davam certo, aprendemos a pensar por conta própria com rigor e coragem. O futuro da programação já estava ali, e você fez questão de que a gente entrasse nele de olhos abertos."
+          "Programar não é empilhar comandos. É cuidar de organismos que precisam resolver problemas reais. Entre arquiteturas agênticas e experimentos que nem sempre davam certo, aprendemos a pensar por conta própria com rigor e coragem. O futuro da programação já estava ali, e você fez questão de que a gente entrasse nele de olhos abertos."
         ]
       },
       {
@@ -610,8 +631,8 @@ window.DADOS = [
         "fotos": [
           {
             "src": "assets/img/homenageados/zanetti/foto-01.webp",
-            "alt": "Imagem ilustrativa gerada por IA: Zanetti sentado em uma pedra diante de uma cachoeira, em meio à natureza.",
-            "legenda": "Zanetti diante da cachoeira."
+            "alt": "Foto: Zanetti sentado em uma pedra diante de uma cachoeira, em meio à natureza.",
+            "legenda": "Zanetti diante da cachoeira: a calma de quem confia no processo."
           }
         ]
       },

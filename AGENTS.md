@@ -19,7 +19,7 @@ Este repositório é uma base estática para os **Cartões de Gratidão** da Tur
 - `.nojekyll` na raiz.
 - Site em pt-BR; `lang="pt-BR"` em todas as páginas.
 - Todas as páginas com `noindex, nofollow`. `robots.txt` com `Disallow: /`.
-- Conteúdo real dos 10 homenageados, adaptado dos itens “Carta Afetiva” do projeto Stitch da Turma Ginga. Não invente fatos, cenas ou falas: use os briefs do Stitch. As imagens atuais são ilustrações geradas por IA; o alt deve declarar isso. Não publique dados pessoais sensíveis.
+- Conteúdo real dos 10 homenageados, adaptado dos itens “Carta Afetiva” do projeto Stitch da Turma Ginga. Não invente fatos, cenas ou falas: use os briefs do Stitch. As imagens atuais são **fotos reais**; o alt deve descrever a cena. Se alguma imagem for gerada por IA, o alt deve declarar isso. Não publique dados pessoais sensíveis.
 - Sem lista pública de homenageados na raiz.
 - Sem confete, glitter, autoplay, música automática ou clichês de formatura. O único dourado é o lacre de cera do envelope; não use ouro em nenhum outro elemento.
 
@@ -43,6 +43,7 @@ Este repositório é uma base estática para os **Cartões de Gratidão** da Tur
 - O envelope tem identidade: nome grande sobre a aba superior em V, três selos postais no canto inferior direito, lacre de cera dourado no vértice e fio de acento; sem disciplina, marca, retrato ou rodapé na frente.
 - Os três selos do envelope são selos postais de papel creme perfurado, com campo de cor vintage — verde, azul e terracota —, a marca centralizada em creme e textura de grão/meio-tom em CSS. Não usam ocre/dourado, texto postal, rotação ou sombra, e não competem com o lacre.
 - Interior de texto limpo: sem molduras, carimbos, números ou enfeites dentro da folha.
+- As legendas das fotos unem a cena a um traço positivo e específico do homenageado; o alt descreve a foto, sem repetir a legenda. Nada de elogio genérico.
 - O fecho da carta usa o símbolo da Turma Ginga em monocromático, no lugar do selo de iniciais. O selo de iniciais continua no envelope como fallback do lacre.
 - O contador de páginas fica **fora** do cartão, no fundo, e só aparece depois da abertura. O par de setas fica **dentro** do cartão, no canto inferior direito, sem círculos. Não há barra de progresso.
 - O lacre de cera no vértice da aba em V é o elemento memorável. Não adicione outro objeto decorativo além dos três selos do envelope.

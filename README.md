@@ -2,7 +2,7 @@
 
 Base de um site estático em português para a Turma Ginga presentear os homenageados da **Alpha EdTech** com cartões de gratidão personalizados, acessados por links individuais.
 
-O conteúdo deste repositório é **real**, adaptado dos itens “Carta Afetiva” do projeto Stitch da Turma Ginga. As 10 cartas são Nuricel, Cummins, Samir, Rogério, Kenji, Flávia, Luis, Mori, Marcotti e Zanetti. As imagens dos homenageados são ilustrações geradas por IA a partir dos briefs da turma; quando houver fotos reais, substitua os arquivos mantendo os mesmos caminhos.
+O conteúdo deste repositório é **real**, adaptado dos itens “Carta Afetiva” do projeto Stitch da Turma Ginga. As 10 cartas são Nuricel, Cummins, Samir, Rogério, Kenji, Flávia, Luis, Mori, Marcotti e Zanetti. As imagens dos homenageados são **fotos reais** cedidas pela turma e pelo projeto Stitch; o alt descreve cada cena. Se alguma imagem for gerada por IA, o alt deve declarar isso.
 
 A home usa o símbolo da Turma Ginga no cartão da coleção e repete as três marcas institucionais no rodapé (Ginga, Alpha EdTech e Cummins), em monocromático. O tratamento de selo postal existe só no envelope.
 
@@ -200,7 +200,7 @@ Se o slug mudar, renomeie também a pasta e as meta tags. O editor avisa sobre i
 | Marcotti | `marcotti` | `/carta/marcotti/` |
 | Zanetti | `zanetti` | `/carta/zanetti/` |
 
-**Exceção:** Rogério tem 6 páginas e não tem página de foto. A única imagem disponível no Stitch era um print de perfil do LinkedIn, com botões e texto de interface; preferimos não publicar esse print. Quando houver uma foto real, adicione uma página `foto` e o arquivo em `assets/img/homenageados/rogerio/`.
+Rogério tem **7 páginas**, incluindo a página de foto “Registros” com três imagens reais do Stitch. As legendas das fotos trazem uma mensagem positiva e específica sobre cada homenageado; o alt descreve a cena.
 
 Os links antigos com `professor`/`professora` foram substituídos; compartilhe os links novos.
 
