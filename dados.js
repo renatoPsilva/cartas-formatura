@@ -451,6 +451,22 @@ window.DADOS = [
         ]
       },
       {
+        "tipo": "texto",
+        "titulo": "Recado da Wanuta",
+        "paragrafos": [
+          "Lembro que quem fez a minha “entrevista técnica” ainda no processo seletivo foi você, professor Luís Carlos, cheguei um pouco apreensiva e a sua abordagem calma e paciente colaborou para que eu ficasse mais tranquila então sou grata por isso; ali ficou bem claro que, você, por já ter estado no lugar de candidato entendia a importância de ser empático ao conduzir um exame de uma aspirante a futura colega de profissão."
+        ]
+      },
+      {
+        "tipo": "texto",
+        "paragrafos": [
+          "Depois, quando chegou a hora de finalmente você ministrar as aulas para a turma, ficou ainda mais forte a percepção da sua paciência e cordialidade.",
+          "Suas aulas foram sempre bem esclarecedoras para mim e sempre me estimularam a buscar aprender e a entender mais, vejo que você sempre tentou elucidar as nossas dúvidas, tentou nos fazer observar os pontos importantes do material e sempre reforçou a indicação de sermos curiosos e interessados.",
+          "Obrigada pelas ótimas contribuições para a minha formação, pela paciência e sugestões inteligentes.",
+          "Wanuta Santos."
+        ]
+      },
+      {
         "tipo": "citacao",
         "texto": "Tudo o que fazemos é por amor; se não for, nem levantamos da cama.",
         "autor": "Luis"
