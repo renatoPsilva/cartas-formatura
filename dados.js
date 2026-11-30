@@ -29,14 +29,14 @@ window.DADOS = [
         "tipo": "texto",
         "titulo": "O Instituto",
         "paragrafos": [
-          "O Instituto Alpha Lumen, que você preside desde 2013, nasceu para reconhecer potencial em estudantes de escolas públicas. Essa cultura de colaboração e autonomia chegou à Alpha EdTech e fez a turma acreditar que o lugar era nosso. Em 2026, mais de quarenta profissionais de software saem daqui sabendo programar — e entendendo que o conhecimento transforma o que está ao redor."
+          "O Instituto Alpha Lumen nasceu para reconhecer potencial em estudantes de escolas públicas. Essa cultura de colaboração e autonomia chegou à Alpha EdTech e fez a turma acreditar que o lugar era nosso. Em 2026, mais de quarenta profissionais de software saem daqui sabendo programar — e entendendo que o conhecimento transforma o que está ao redor."
         ]
       },
       {
         "tipo": "texto",
         "titulo": "O compromisso",
         "paragrafos": [
-          "Saímos com uma responsabilidade que não cabe em um diploma: a de retribuir. “Uma vez Alpha, sempre Alpha” deixa de ser lema e vira compromisso. Abrir portas para quem vem depois, como você abriu para nós. Obrigado, Dona Nuricel, por sonhar antes, por sustentar o sonho quando ele ainda era frágil e por nos dar ferramentas para transformar nossas vidas e o que está ao redor."
+          "Saímos com uma responsabilidade que não cabe em um diploma: a de retribuir. “Uma vez Alpha, sempre Alpha” deixa de ser lema e vira compromisso. Abrir portas para quem vem depois, como você abriu para nós. Obrigado, Nuricel, por sonhar antes, por sustentar o sonho quando ele ainda era frágil e por nos dar ferramentas para transformar nossas vidas e o que está ao redor."
         ]
       },
       {
@@ -63,7 +63,7 @@ window.DADOS = [
       {
         "tipo": "citacao",
         "texto": "A tecnologia só encontra sentido quando serve às pessoas e ao potencial de quem está começando.",
-        "autor": "Síntese da presença de Nuricel na Alpha EdTech"
+        "autor": "Síntese da Turma Ginga"
       },
       {
         "tipo": "assinatura",
@@ -208,15 +208,14 @@ window.DADOS = [
         "tipo": "texto",
         "titulo": "Querido Rogério",
         "paragrafos": [
-          "Quando alguma coisa trava no meio da aula, o primeiro nome que a turma procura é o seu. Você não está no palco, mas está por perto: nos bastidores de cada aula, no ambiente que insiste em não abrir. Foram muitos dias assim — um código que não rodava, uma aula que precisava acontecer sem atrito. Você aparecia, ouvia e resolvia. E a aula seguia."
+          "Quando alguma coisa trava no meio da aula, o primeiro nome que a turma procura é o seu. Você não está no palco, mas está por perto: nos bastidores de cada aula, no ambiente que insiste em não abrir. Foram muitos dias assim — uma aula que precisava acontecer sem atrito. Você aparecia, ouvia e resolvia. E a aula seguia."
         ]
       },
       {
         "tipo": "texto",
         "titulo": "Os gargalos que somem",
         "paragrafos": [
-          "Seu trabalho é feito de gargalos que somem. Um acesso liberado, um ambiente ajustado, uma dúvida que já não é urgente. Quase ninguém vê, mas é o que permite a aula acontecer sem tropeço.",
-          "Você descomplica o que parece difícil e não trata problema técnico como incômodo. Trata como parte do caminho de quem aprende, com paciência para explicar de novo."
+          "Seu trabalho é feito de gargalos que somem. Um acesso liberado, um ambiente ajustado, uma dúvida que já não é urgente. Quase ninguém vê, mas é o que permite a aula acontecer sem tropeço."
         ]
       },
       {
