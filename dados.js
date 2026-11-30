@@ -257,7 +257,7 @@ window.DADOS = [
       },
       {
         "tipo": "citacao",
-        "texto": "A melhor tecnologia é a que some no caminho e deixa cada aluno e professor chegar mais longe.",
+        "texto": "A melhor tecnologia é a que some no caminho: o suporte certo resolve o que trava e deixa cada pessoa seguir mais longe.",
         "autor": "Síntese da presença de Rogério na Alpha EdTech"
       },
       {
