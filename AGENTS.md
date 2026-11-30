@@ -101,6 +101,10 @@ Este repositório é uma base estática para os **Cartões de Gratidão** da Tur
 - ZIP do editor com `dados.js` + imagens + `LEIA-ME.txt`.
 - Verificar a URL publicada do GitHub Pages depois do deploy.
 
+## Publicação
+
+- Depois de concluir qualquer alteração pedida pelo usuário, criar um commit descritivo e dar push em `main` sem esperar confirmação.
+
 ## O que não fazer
 
 - Não usar Google Drive, Cloudflare Images, backend, banco ou tokens.
